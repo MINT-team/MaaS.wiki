@@ -11,7 +11,7 @@ This guide shows how to use the Domain Specific Language provided by MaaS.
 Index
 ---
 
-* Cell
-* Document
-* Collection
-* Dashboard
+* [Cell](https://github.com/MINT-team/MaaS/wiki/Cell)
+* [Document](https://github.com/MINT-team/MaaS/wiki/Document)
+* [Collection](https://github.com/MINT-team/MaaS/wiki/Collection)
+* [Dashboard](https://github.com/MINT-team/MaaS/wiki/Dashboard)
