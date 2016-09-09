@@ -1,6 +1,3 @@
-Collection
-====
-
 The `Collection` keyword creates a new Collection object. The way information shall be displayed in a visualization page will be derived from it.
 Its identity fields are:
 
