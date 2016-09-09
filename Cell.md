@@ -8,8 +8,6 @@ Its identity fields are:
 * **label (optional)**: this attribute accepts a string. It contains the string that is going to be displayed as a title to the query result;  
 * **table (required)**: this attribute accepts a string. It contains the name of the MongoDB database Collection to which the query is going to make reference.  When this is defined, alongside the `name` attribute, the `value` body property has to be left blank;  
 * **type (required)**: It contains the type of the data contained in the `value` body property or in the result of a query. Possible types are:
- * **Array**: an array of elements;
- * **Object**: a JSON object;
  * **Link**: a link to a specific resource
 
     ```
