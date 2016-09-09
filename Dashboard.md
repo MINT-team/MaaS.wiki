@@ -47,8 +47,5 @@ Dashboard(
             ){
             }
         )
-        action(
-            Export: "json"
-        )
     }
 ```
