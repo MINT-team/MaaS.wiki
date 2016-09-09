@@ -13,7 +13,30 @@ Its identity fields are:
 
 Its body fields are:
 
-* **row (optional)**: this parameter accepts a string. It corresponds to the information of a row in the Document. Please view section *3.6.5 - Row configuration* of the *User Manual* for further explanation about this field;
+* **row (optional)**: It corresponds to the information of a row in the Document and contains the fields described below
+
+   * **name (required)**: it's the name of the MongoDB document's column;
+   * **type (required)**: It contains the type of the data contained in the row. Possible types are:
+      * **Array**: an array of elements;
+      * **Object**: a JSON object;
+      * **Link**: a link to a specific resource
+
+         ```
+         link(
+             label: <text to show>
+         )
+         ```
+
+      * **Image**: an image file
+         ```
+         image(
+             height: <pixels>
+             width: <pixels>
+         )
+         ```
+
+     * **String**: a simple string;
+     * **Number**: a simple number.
 
 * **action (optional)**: this parameter accepts a string. It contains the actions that can be invoked from the Document. Please view section *3.6.7 - Action configuration* of the *User Manual* for further explanation about this field.
 
@@ -44,33 +67,4 @@ Document (
             transformation: function(val) { return val.length; }
         )
     }
-```
-Two types of independent `Document`:
-```
-    1)
-        Identity:
-            table | required
-            label | optional
-            sortby | optional
-            order | optional | asc
-            query | optional
-        Body:
-            row
-            action | optional
-    Row:
-        Identity:
-            name | required
-            label | optional
-            transformation | optional
-            type | required
-    
-    2)
-        Identity:
-            table | required
-            label | optional
-            sortby | optional
-            order | optional | asc
-            query | optional
-        Body:
-            action | optional
 ```
