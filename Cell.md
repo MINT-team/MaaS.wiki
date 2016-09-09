@@ -7,7 +7,13 @@ Its identity fields are:
 * **name (required)**: this attribute accepts a string. It contains the name of the MongoDB database column to which the query is going to make reference. When this is defined, alongside the `table` attribute, the `value` body property has to be left blank;  
 * **label (optional)**: this attribute accepts a string. It contains the string that is going to be displayed as a title to the query result;  
 * **table (required)**: this attribute accepts a string. It contains the name of the MongoDB database Collection to which the query is going to make reference.  When this is defined, alongside the `name` attribute, the `value` body property has to be left blank;  
-* **type (required)**: this attribute accepts a string. It contains the type of the data contained in the `value` body property or in the result of a query;  
+* **type (required)**: this attribute accepts a string. It contains the type of the data contained in the `value` body property or in the result of a query. Possible types are:
+ * **Array**: an array of elements;
+ * **Object**: a JSON object;
+ * **Link**: a link to a specific resource;
+ * **Image**: an image file;
+ * **String**: a simple string;
+ * **Number**: a simple number.
 * **sortby (optional)**: this attribute accepts a string. It contains the name of the MongoDB database column that the query will use as a reference to sort the result;  
 * **order (optional)**: this attribute accepts a string with value `"asc"` o `"desc"`. It's the type of order for the sortby parameter:  
 	
