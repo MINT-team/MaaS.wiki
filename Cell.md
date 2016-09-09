@@ -1,7 +1,7 @@
 Cell
 ====
 
-The Cell'keyword defines the configuration of the Cell object of a table row. This is the smallest fundamental element of a DSL configuration, and its content is the first value of the result of a query. A Cell can also contain an image or a link.
+The `Cell` keyword defines the configuration of the Cell object of a table row. This is the smallest fundamental element of a DSL configuration, and its content is the first value of the result of a query. A Cell can also contain an image or a link.
 Its identity fields are:
 
 * **name (required)**: this attribute accepts a string. It contains the name of the MongoDB database column to which the query is going to make reference. When this is defined, alongside the `table` attribute, the `value` body property has to be left blank;  
