@@ -16,9 +16,9 @@ Its identity fields are:
 
 Its body fields are:
 
-* **column (optional)**: this parameter accepts a string. It corresponds to the information of a column in the Document. Please view section *3.6.6 - Column configuration* for further explanation about this field;
+* **column (optional)**: this parameter accepts a string. It corresponds to the information of a column in the Document. Please view section *3.6.6 - Column configuration* of the *User Manual* for further explanation about this field;
 
-* **action (optional)**: this parameter accepts a string. It contains the actions that can be invoked from the Document. Please view section *3.6.7 - Action configuration* for further explanation about this field.
+* **action (optional)**: this parameter accepts a string. It contains the actions that can be invoked from the Document. Please view section *3.6.7 - Action configuration* of the *User Manual* for further explanation about this field.
 
 The following code shows an example of Collection configuration and some syntax variations that allow the creation of valid Collections. The syntax for the creation of internal Documents (which are constituted inside another Collection) is also shown.
 
