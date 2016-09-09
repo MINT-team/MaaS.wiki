@@ -1,6 +1,3 @@
-Dashboard
-====
-
 The `Dashboard` keyword creates a new Dashboard object. Al the other configurations will derive from it. The fundamental unit of a Dashboard is the row, just like in a table structure. In each row various objects can be placed (apart from other Dashboards), each inserted object defines a column in the row. The Dashboard, if used, must be the first element of a DSL configuration.
 Its identity field is:
 
