@@ -13,7 +13,7 @@ Its identity fields are:
 
 Its body fields are:
 
-* **row (optional)**: It corresponds to the information of a row in the Document and contains the fields described below
+* **row (optional)**: It corresponds to the information of a row in the Document. It's composed by the fields described below
 
    * **name (required)**: it's the name of the MongoDB document's column;
    * **type (required)**: It contains the type of the data contained in the row. Possible types are:
@@ -38,7 +38,10 @@ Its body fields are:
      * **String**: a simple string;
      * **Number**: a simple number.
 
-* **action (optional)**: this parameter accepts a string. It contains the actions that can be invoked from the Document. Please view section *3.6.7 - Action configuration* of the *User Manual* for further explanation about this field.
+* **action (optional)**: It contains the actions that can be invoked from the Document. It's composed by the fields described below
+   * **Export (optional)**: it's the action that exports the data structure of the Document. Possible values are `json`, `csv`, `true`, `false`;
+   * **SendEmail (optional)**: it's the action that sends an email containing the data structure of the Document. Possible values are `json`, `csv`, `true`, `false`.
+
 
 The following code shows an example of Document configuration and two syntax variations that allow the creation of valid Documents.
 
