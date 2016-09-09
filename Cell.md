@@ -18,7 +18,7 @@ Its identity fields are:
     )
     ```
 
- * **Image**: an image file:
+ * **Image**: an image file
     ```
     image(
         height: <pixels>
@@ -72,30 +72,4 @@ Cell (
     }
 ){
 }
-```
-Two types of Cell:
-```  
-    1) Cell with value:
-        Identity:
-            type | required | "string"
-            label | optional
-            columnLabel | optional
-            transformation | optional
-        Body:
-            value | required
-    
-    2) Cell without value:
-        Identity:
-            name | required
-            table | required
-            label | optional
-            transformation | optional
-            columnLabel | optional
-            type | required | "string"
-            sortby | optional
-            order | optional | "asc"
-            query | optional
-        Body:
-            empty
-
 ```
