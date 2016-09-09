@@ -16,6 +16,7 @@ Its body fields are:
 * **row (optional)**: It corresponds to the information of a row in the Document. It's composed by the fields described below
 
    * **name (required)**: it's the name of the MongoDB document's column;
+   * **label (optional)**: it's an alternative name for the document's column;
    * **type (required)**: It contains the type of the data contained in the row. Possible types are:
       * **Array**: an array of elements;
       * **Object**: a JSON object;
@@ -43,7 +44,7 @@ Its body fields are:
    * **SendEmail (optional)**: it's the action that sends an email containing the data structure of the Document. Possible values are `json`, `csv`, `true`, `false`.
 
 
-The following code shows an example of Document configuration and two syntax variations that allow the creation of valid Documents.
+The following code shows an example of Document.
 
 ```
 Document ( 
