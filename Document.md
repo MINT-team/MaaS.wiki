@@ -1,6 +1,3 @@
-Document
-====
-
 The `Document` keyword defines the configuration of the Document object in a table. This is the element that most of all represents the concept of "document" as it is intended in a MongoDB database.
 Its identity fields are:
 
