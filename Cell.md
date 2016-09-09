@@ -42,7 +42,7 @@ Its body field is:
 
 * **value (required)**: this parameter contains an arbitrary value to be shown as the result of the query. When this is defined the identity attributes `name` and `table` must be left blank;  
 
-The following code shows two syntax variations that allow the creation of valid Cell configurations.
+The following code shows two examples of a Cell.
 
 Cell with value:
 ```
