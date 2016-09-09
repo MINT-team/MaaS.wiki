@@ -13,11 +13,38 @@ Its identity fields are:
 
 Its body fields are:
 
-* **column (optional)**: this parameter accepts a string. It corresponds to the information of a column in the Document. Please view section *3.6.6 - Column configuration* of the *User Manual* for further explanation about this field;
+* **column (optional)**: It corresponds to the information of a column in the Collection. It's composed by the fields described below
+   
+   * **name (required)**: it's the name of the MongoDB collection's column;
+   * **label (optional)**: it's an alternative name for the column's column;
+   * **type (required)**: It contains the type of the data contained in the column. Possible types are:
+      * **Array**: an array of elements;
+      * **Object**: a JSON object;
+      * **Link**: a link to a specific resource
 
-* **action (optional)**: this parameter accepts a string. It contains the actions that can be invoked from the Document. Please view section *3.6.7 - Action configuration* of the *User Manual* for further explanation about this field.
+         ```
+         link(
+             label: <text to show>
+         )
+         ```
 
-The following code shows an example of Collection configuration and some syntax variations that allow the creation of valid Collections. The syntax for the creation of internal Documents (which are constituted inside another Collection) is also shown.
+      * **Image**: an image file
+         ```
+         image(
+             height: <pixels>
+             width: <pixels>
+         )
+         ```
+
+     * **String**: a simple string;
+     * **Number**: a simple number.
+
+
+* **action (optional)**: It contains the actions that can be invoked from the Collection. It's composed by the fields described below
+   * **Export (optional)**: it's the action that exports the data structure of the Collection. Possible values are `json`, `csv`, `true`, `false`;
+   * **SendEmail (optional)**: it's the action that sends an email containing the data structure of the Collection. Possible values are `json`, `csv`, `true`, `false`.
+
+The following code shows an example of Collection:
 
 ```
 Collection(
@@ -54,63 +81,4 @@ Collection(
         name: "5"
     )
 }
-```
-
-Two types of Collection:
- 
-```   
-    1)
-        Identity:
-            table | required
-            label | optional
-            sortby | optional
-            query | optional
-            order | optional
-            perpage | optional
-        Body:
-            action | optional
-            column | optional
-        
-    2)
-        Identity:
-            table | required
-            label | optional
-            sortby | optional
-            query | optional
-            order | optional
-            perpage | optional
-        Body:
-            action | optional
-            column | optional
-            document
-            
-        Column:
-            name | required
-            selectable | optional | false
-            sortable | optional | false
-            type | required | false
-            label | optional
-            transformation | optional
-```
-
-Two types of Document inside a Collection (if defined):
-
-```
-    1)
-        Identity:
-            populate | optional
-        Body:
-            row
-    Row:
-        Identity:
-            name | required
-            label | optional
-            transformation | optional
-            type | required
-            
-    2)
-        Identity:
-            populate | optional
-        Body:
-            empty
 ```
