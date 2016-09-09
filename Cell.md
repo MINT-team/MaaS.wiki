@@ -10,8 +10,22 @@ Its identity fields are:
 * **type (required)**: this attribute accepts a string. It contains the type of the data contained in the `value` body property or in the result of a query. Possible types are:
  * **Array**: an array of elements;
  * **Object**: a JSON object;
- * **Link**: a link to a specific resource;
- * **Image**: an image file;
+ * **Link**: a link to a specific resource
+
+    ```
+    link(
+        label: <text to show>
+    )
+    ```
+
+ * **Image**: an image file:
+    ```
+    image(
+        height: <pixels>
+        width: <pixels>
+    )
+    ```
+
  * **String**: a simple string;
  * **Number**: a simple number.
 * **sortby (optional)**: this attribute accepts a string. It contains the name of the MongoDB database column that the query will use as a reference to sort the result;  
