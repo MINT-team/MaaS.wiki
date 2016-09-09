@@ -26,9 +26,8 @@ Its body field is:
 
 The following code shows two syntax variations that allow the creation of valid Cell configurations.
 
-```
 Cell with value:
-
+```
 Cell (
     type: 'string',
     columnLabel: 'Name',
@@ -39,9 +38,9 @@ Cell (
 ){
     value: 'prova'
 }
-
+```
 Cell without value:
-
+```
 Cell (
     name: 'name',
     type: 'string',
@@ -53,9 +52,9 @@ Cell (
     }
 ){
 }
-
+```
 Two types of Cell:
-        
+```  
     1) Cell with value:
         Identity:
             type | required | "string"
