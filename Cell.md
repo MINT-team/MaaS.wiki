@@ -1,6 +1,3 @@
-Cell
-====
-
 The `Cell` keyword defines the configuration of the Cell object of a table row. This is the smallest fundamental element of a DSL configuration, and its content is the first value of the result of a query. A Cell can also contain an image or a link.
 Its identity fields are:
 
